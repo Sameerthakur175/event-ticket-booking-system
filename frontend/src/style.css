@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+body {
+    background-color: #faf9f5;
+    color: #242721;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input,
+button {
+    padding: 10px 14px;
+    border-radius: 5px;
+}
+
+input {
+    background-color: white;
+    border: 1px solid #cccac1;
+    width: 100%;
+    min-width: 0;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: 2px solid #205342;
+    outline-offset: 1px;
+}
+
+button {
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+button:hover {
+    text-decoration: underline;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.primary {
+    background-color: #205342;
+    color: white;
+}
+
+.primary:hover {
+    background-color: #173e31;
+    text-decoration: none;
+}
+
+label {
+    font-size: 14px;
+}
+
+label input {
+    margin-top: 5px;
+}
+
+h1,
+h2 {
+    font-family: Georgia, serif;
+}
+
+article {
+    line-height: 1.7;
+}

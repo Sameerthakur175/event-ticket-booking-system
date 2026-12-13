@@ -1,0 +1,68 @@
+# Java and Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Keep Maven wrapper
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# React and Node.js
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+.vite/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local configuration
+application-local.properties
+application-local.yml
+application-dev.properties
+
+# Database files
+*.db
+*.sqlite
+*.mv.db
+*.trace.db
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.jks
+HELP.md
