@@ -90,8 +90,10 @@ public class EventService {
             );
         }
 
-        if (minPrice != null && maxPrice != null
-                && minPrice.compareTo(maxPrice) > 0) {
+        if ((minPrice != null && minPrice.signum() < 0)
+                || (maxPrice != null && maxPrice.signum() < 0)
+                || (minPrice != null && maxPrice != null
+                && minPrice.compareTo(maxPrice) > 0)) {
 
             throw new ResponseStatusException(
                     HttpStatus.BAD_REQUEST,
