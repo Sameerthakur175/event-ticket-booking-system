@@ -90,16 +90,7 @@ public class EventService {
             );
         }
 
-        if ((minPrice != null && minPrice.signum() < 0)
-                || (maxPrice != null && maxPrice.signum() < 0)
-                || (minPrice != null && maxPrice != null
-                && minPrice.compareTo(maxPrice) > 0)) {
-
-            throw new ResponseStatusException(
-                    HttpStatus.BAD_REQUEST,
-                    "Invalid price range"
-            );
-        }
+        validatePriceRange(minPrice, maxPrice);
 
         Instant now = Instant.now();
 
@@ -292,5 +283,22 @@ public class EventService {
     private String normalize(String code) {
 
         return code.trim().toUpperCase(Locale.ROOT);
+    }
+
+    private void validatePriceRange(
+            BigDecimal minPrice,
+            BigDecimal maxPrice
+    ) {
+
+        if ((minPrice != null && minPrice.signum() < 0)
+                || (maxPrice != null && maxPrice.signum() < 0)
+                || (minPrice != null && maxPrice != null
+                && minPrice.compareTo(maxPrice) > 0)) {
+
+            throw new ResponseStatusException(
+                    HttpStatus.BAD_REQUEST,
+                    "Invalid price range"
+            );
+        }
     }
 }
